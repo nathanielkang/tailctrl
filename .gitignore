@@ -1,9 +1,13 @@
 # Experiment outputs (generated locally; not part of the public code release)
 outputs/
 results/
+*.log
+
+# Local scratch CSVs/JSON outside the tracked paper_results/ tables
 *.csv
 *.json
-*.log
+!paper_results/
+!paper_results/**
 
 # Python
 __pycache__/

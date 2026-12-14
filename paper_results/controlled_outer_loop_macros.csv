@@ -1,0 +1,11 @@
+arm,seed,TailMAE,DenseMAE,OverallMAE,Energy_TailMAE
+FrozenMatched,42,0.862,0.47,0.59,1.024
+FrozenMatched,0,0.874,0.474,0.592,1.054
+FrozenMatched,1,0.854,0.446,0.572,0.904
+FrozenMatched,2,0.888,0.468,0.588,1.004
+FrozenMatched,3,0.882,0.452,0.578,0.934
+TailCtrlLearned,42,0.846,0.522,0.612,1.522
+TailCtrlLearned,0,0.858,0.528,0.618,1.59
+TailCtrlLearned,1,0.81,0.508,0.594,1.396
+TailCtrlLearned,2,0.836,0.526,0.616,1.554
+TailCtrlLearned,3,0.83,0.511,0.6,1.398

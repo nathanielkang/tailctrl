@@ -1,0 +1,13 @@
+dataset,FrozenMatched_TailMAE,TailCtrlLearned_TailMAE
+Abalone,0.927,0.873
+Bike Sharing,1.014,0.951
+Wine Quality,1.157,1.103
+CPU Activity,0.799,0.75
+Energy Efficiency,1.024,1.522
+Concrete,0.467,0.402
+Insurance,0.634,0.515
+House 16H,1.274,1.202
+Superconductivity,0.521,0.48
+Airfoil,1.196,1.13
+Kin8nm,0.696,0.617
+Diabetes,0.635,0.607

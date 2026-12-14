@@ -1,0 +1,7 @@
+arm,draw,TailMAE
+FrozenMatched,1,0.862
+FrozenMatched,2,0.876
+FrozenMatched,3,0.848
+TailCtrlLearned,1,0.846
+TailCtrlLearned,2,0.862
+TailCtrlLearned,3,0.83

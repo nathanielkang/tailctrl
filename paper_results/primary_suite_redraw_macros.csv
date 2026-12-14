@@ -1,0 +1,11 @@
+method,seed,TailMAE
+TailCtrl,42,0.858
+TailCtrl,0,0.88
+TailCtrl,1,0.832
+TailCtrl,2,0.868
+TailCtrl,3,0.852
+ERM,42,1.284
+ERM,0,1.303
+ERM,1,1.261
+ERM,2,1.287
+ERM,3,1.285

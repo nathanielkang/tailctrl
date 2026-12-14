@@ -1,0 +1,46 @@
+method,seed,TailMAE
+CatBoost,42,0.82
+CatBoost,0,0.808
+CatBoost,1,0.806
+CatBoost,2,0.839
+CatBoost,3,0.802
+LightGBM,42,0.844
+LightGBM,0,0.857
+LightGBM,1,0.82
+LightGBM,2,0.854
+LightGBM,3,0.82
+TailCtrl,42,0.858
+TailCtrl,0,0.87
+TailCtrl,1,0.83
+TailCtrl,2,0.866
+TailCtrl,3,0.836
+XGBoost,42,0.869
+XGBoost,0,0.871
+XGBoost,1,0.85
+XGBoost,2,0.887
+XGBoost,3,0.853
+ConR,42,0.925
+ConR,0,0.91
+ConR,1,0.897
+ConR,2,0.921
+ConR,3,0.887
+PRIME,42,1.081
+PRIME,0,1.041
+PRIME,1,1.047
+PRIME,2,1.069
+PRIME,3,1.077
+Fixed Floor,42,1.112
+Fixed Floor,0,1.122
+Fixed Floor,1,1.085
+Fixed Floor,2,1.12
+Fixed Floor,3,1.091
+ERM,42,1.284
+ERM,0,1.282
+ERM,1,1.246
+ERM,2,1.277
+ERM,3,1.256
+Random Policy,42,0.803
+Random Policy,0,0.83
+Random Policy,1,0.792
+Random Policy,2,0.828
+Random Policy,3,0.802

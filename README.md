@@ -61,21 +61,23 @@ python scripts/smoke_hypergrad.py
 
 ## Reproduce
 
-Default settings are in `config/tailctrl_default.yaml`. Outputs stay under `outputs/`.
+Default settings are in `config/tailctrl_default.yaml`. Training outputs stay under `outputs/` (local). Tracked run-level metric summaries for the printed tables live under `paper_results/`.
 
 ```bash
 python scripts/run_phase_a_suite.py --config config/tailctrl_default.yaml --seed 42
 python scripts/run_benchmark_suite.py --config config/tailctrl_default.yaml --seed 42 --out-dir outputs/suite
 python scripts/run_multi_seed_suite.py --config config/tailctrl_default.yaml --seeds 0 1 2 3 4
 python scripts/aggregate_experiment_outputs.py --out-dir outputs/aggregated
+python scripts/regenerate_paper_tables.py
 ```
 
 ## Layout
 
 ```
 src/tailctrl/     data, backbone, geometry, controller, losses, bilevel trainer
-scripts/          smoke tests and experiment drivers
+scripts/          smoke tests, experiment drivers, table regeneration
 config/           YAML settings
+paper_results/    run-level metric summaries for the printed tables
 docs/figures/     figures used in this README
 ```
 
